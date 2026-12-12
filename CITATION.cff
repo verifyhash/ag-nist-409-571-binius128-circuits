@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these symmetric algebraic-geometry Boolean circuits, tensors, or Bristol Fashion netlists, please cite this release."
+title: "Symmetric Algebraic-Geometry Zero-NOT Boolean Circuits and Bristol Fashion Netlists for NIST B-409/K-409 (2,256 AND), NIST B-571/K-571 (3,315 AND), and Sub-5n GF(2^128) GHASH / Binius Tower (636 AND) at AD=1"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+authors:
+  - name: "VerifyHash"
+repository-code: "https://github.com/verifyhash/ag-nist-409-571-binius128-circuits"
+keywords:
+  - boolean circuits
+  - bilinear complexity
+  - algebraic geometry
+  - NIST binary ECC
+  - Binius
+  - Bristol Fashion

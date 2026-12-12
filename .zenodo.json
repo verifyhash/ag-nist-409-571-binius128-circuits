@@ -1,0 +1,23 @@
+{
+  "title": "Symmetric Algebraic-Geometry Zero-NOT Boolean Circuits and Bristol Fashion Netlists for NIST B-409/K-409 (2,256 AND), NIST B-571/K-571 (3,315 AND), and Sub-5n GF(2^128) GHASH / Binius Tower (636 AND) at AD=1",
+  "upload_type": "dataset",
+  "description": "Four 100% symmetric (U=V) zero-NOT {AND, XOR} Boolean circuits, plain-text (U,V,W) bilinear decompositions, and native Bristol Fashion netlists at AD=1: GF(2^409) NIST B-409/K-409 at 2,256 AND (182,543 total, GD=28; -239 ANDs / -9.58% vs. Ballet-Bonnecaze-Tukumuli 2016 / Ballet et al. 2021 Table 3 mu_2^sym=2,495), GF(2^571) NIST B-571/K-571 at 3,315 AND (332,816 total, GD=31; -251 ANDs / -7.04% vs. 3,566), and sub-5n GF(2^128) at 636 AND (4.969n) in both AES-GCM/GHASH (19,950 total, GD=24) and Wiedemann/Binius 7-level binary tower basis (19,882 total, GD=25). All four are algebraically proven across all m^2 basis pairs.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "Boolean circuits",
+    "bilinear complexity",
+    "Chudnovsky-Chudnovsky",
+    "NIST B-409",
+    "NIST B-571",
+    "Binius",
+    "GHASH",
+    "Bristol Fashion"
+  ],
+  "license": "mit",
+  "version": "1.0.0"
+}
